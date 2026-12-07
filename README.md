@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 # Kidney Wait List Data Analysis
 ---
-## Marcela - Map Visualization
+## Map Visualization
 ---
 ![Image Link](https://github.com/mwsierzega/Project3/blob/marcela/2_Images/map-final-full-view.png)
 ![Image Link](https://github.com/mwsierzega/Project3/blob/marcela/2_Images/gif-final-layers-view.gif)
@@ -18,7 +18,7 @@ https://github.com/mwsierzega/Project3/tree/marcela
 ---
 ---
 ---
-## Sunderiya - Kidney Graphs
+## Kidney Graphs
 ---
 ## Characteristics: Both datasets provide information about the ATS Standard Deviation for different characteristics of kidney transplant candidates. The characteristics include Overall, Donation Service Area, CPRA (Calculated Panel Reactive Antibody), Blood Type, Prior Kidney Transplant, Diagnosis, Age, Urban/Rural, Education, Gender, Insurance Type, Race/Ethnicity, BMI (Body Mass Index), Community Risk Score, and Citizenship
 The "Overall Variability in Access-to-Transplant Score (ATS)" typically represents the average or overall level of variability in access across all waitlisted kidney candidates. It provides a general assessment of the fairness of the transplantation system in terms of granting access to deceased donor kidneys
@@ -42,10 +42,7 @@ Although there may be some year-to-year variations, the overall trend exhibits s
 ![Screenshot 2023-05-27 at 10 46 36 PM](https://github.com/mwsierzega/Project3/assets/123790798/c15e50ee-8478-4070-baf2-2271d860d3bf)
 
 ---
-## Kathleen - Cleaning, Database
----
----
-## Vidul - Webpage
+## Webpage
 Using HTMl, JavaScript, and CSS alongside bootstrap the research and analysis described above was compiled together into an online portal that users can interact with to find the organ donation information they are looking for. 
 
 This was an involved process as everyone did their work separately and the file structure needed to be changed carefully to make sure everyones work can be compiled together without the map or charts breaking. This meant making sure all of the data is being called from the same location and file paths are defined carefully and accurately. 
