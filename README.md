@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Kidney Wait List Data Analysis
 ---
 ## Map Visualization
